@@ -1,0 +1,11 @@
+.nav {
+  margin-bottom: 2rem;
+  padding: 1rem;
+  border-bottom: 2px solid #ddd;
+  display: flex;
+  gap: 1rem;
+}
+
+.navLink {
+  font-weight: bold;
+}
